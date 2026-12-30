@@ -1,0 +1,7 @@
+django
+djangorestframework
+web3
+reportlab
+qrcode[pil]
+python-dotenv
+requests
